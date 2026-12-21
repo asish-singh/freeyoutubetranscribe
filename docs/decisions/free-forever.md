@@ -2,6 +2,8 @@
 
 *A decision record for [freeyoutubetranscribe.com](https://freeyoutubetranscribe.com). The source is private; this documents the reasoning, which isn't.*
 
+*Update, December 2026. Two points in this record no longer describe the site. Since October 2026 the tool and guide pages are set up for ads, and since November 2026 cached transcripts are reachable by direct link only and are not indexed by search engines. The price is still zero. The README describes the current state.*
+
 ## The market situation
 
 YouTube transcript tools are a crowded space with a predictable business model. YouTube blocks transcript requests from datacenter IPs, so competitors pay for proxy fleets to get around it, and that per request cost forces paywalls, rate limits, and signups. Every competitor's pricing is downstream of the same infrastructure bill.

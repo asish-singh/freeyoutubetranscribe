@@ -1,6 +1,6 @@
 # freeyoutubetranscribe.com
 
-**Paste a YouTube link, read the video.** Free forever, no signup, no limits.
+**Paste a YouTube link, read the video.** Free forever, no signup, no paywall.
 
 **Try it: [freeyoutubetranscribe.com](https://freeyoutubetranscribe.com)**
 
@@ -20,7 +20,7 @@ Video is where most of the world's knowledge lands first, but video is a slow an
 - **Students, journalists, and researchers** can search, quote, and cite video the way they would a document.
 - **Anyone using AI tools** can copy a transcript formatted for pasting straight into a chat assistant.
 
-There is no paywall, no account, no rate limit, and no ads. The service is built so that the marginal cost of one more user is effectively zero, which is what "free forever" requires to actually stay true.
+There is no paywall and no account. Since October 2026 the tool and guide pages are set up for Google AdSense ads, and transcript pages never carry them. Light daily limits per address protect the shared cache and the server fallback from scrapers, and reading through your own browser is not limited. The service is built so that the marginal cost of one more user is effectively zero, which is what "free forever" requires to actually stay true.
 
 ## What makes it unusual
 
@@ -28,9 +28,9 @@ There is no paywall, no account, no rate limit, and no ads. The service is built
 
 YouTube aggressively blocks transcript requests coming from datacenter and cloud IPs, which is why so many transcript sites are slow, broken, or hide behind paywalls that fund proxy fleets. This site takes a different route: the transcript is fetched by **your own browser, directly from YouTube**, the same way it would be if you were watching the video. No scraping servers, no proxies, no per-request cost, nothing to block. A server-side fallback covers unusual networks.
 
-### Every reader makes the library bigger
+### Every reader warms the cache
 
-Each transcript anyone views is cached at the edge and becomes a permanent, search-indexable public page. The sitemap grows automatically from the cache. The public library is literally built by the people who use the tool, one video at a time, at no extra cost to anyone.
+Each transcript anyone views is cached at the edge, so the same link opens instantly the next time. Since November 2026 cached transcripts are reachable by direct link only. There is no public catalogue, and search engines are told not to index them.
 
 ### Machine learning that runs on your device
 
